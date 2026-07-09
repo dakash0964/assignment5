@@ -1,0 +1,27 @@
+#create database
+create database Abc_company;
+#create table
+use Abc_company;
+create table Employees (
+Empid int primary key,
+EmpName varchar(50),
+Department varchar(50),
+Salary decimal(10,2)
+);
+
+#insert into
+insert into Employees values (1, 'Akash', 'HR', 50000.00), (2, 'Babu', 'IT', 75000.00), (3,'Chandra', 'Finance',35000.00),
+(4, 'Dayalan', 'IT',80000.00);
+
+#select query Using where
+select * from Employees where Department = 'IT';
+
+#update query using where
+update Employees
+set salary = 55000.00 where Empid = 1;
+select * from Employees;
+
+#delete query using where
+delete from Employees
+where Empid = 3;
+select * from Employees;
